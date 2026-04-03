@@ -3,162 +3,165 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>HappyTales - Personalized Kids' Books with Animal Characters</title>
-  <meta name="description" content="HappyTales offers personalized children's books featuring fun animal characters with wonderful moral stories. Join the waitlist!" />
+  <title>HappyTales - Kids' Books with Animal Characters & Morals</title>
+  <meta name="description" content="HappyTales offers personalized children's books featuring funny animal characters and positive morals. Sign up for the waitlist!" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
     body {
-      margin:0;
-      font-family: 'Poppins', sans-serif;
-      background: #f7f9fc;
-      color: #333;
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
-    }
-    header {
-      background: #4caf50;
-      color: white;
-      padding: 1.5rem 2rem;
-      text-align: center;
-      box-shadow: 0 2px 6px rgb(0 0 0 / 0.15);
-    }
-    header h1 {
       margin: 0;
-      font-weight: 700;
-      font-size: 2rem;
-      letter-spacing: 0.05em;
+      font-family: 'Poppins', sans-serif;
+      background: #e0f2f1;
+      color: #2c3e50;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
     }
-    main {
-      flex: 1;
-      padding: 2rem 1rem 3rem;
-      max-width: 600px;
-      margin: 0 auto;
+    .container {
+      background: white;
+      max-width: 480px;
+      border-radius: 12px;
+      padding: 32px 24px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
       text-align: center;
     }
-    main h2 {
-      font-weight: 700;
-      font-size: 1.8rem;
-      margin-bottom: 0.5rem;
-      color: #2a6e27;
+    h1 {
+      color: #00796b;
+      font-weight: 600;
+      font-size: 2.8rem;
+      margin-bottom: 4px;
     }
-    main p.lead {
-      font-size: 1.25rem;
-      color: #555;
-      margin-bottom: 1.5rem;
-      line-height: 1.5;
+    h2 {
+      font-weight: 400;
+      font-size: 1.3rem;
+      margin-bottom: 24px;
+      color: #004d40;
     }
-    main img {
-      max-width: 100%;
-      height: auto;
-      margin-bottom: 1.5rem;
-      border-radius: 12px;
-      box-shadow: 0px 8px 16px rgb(74 126 54 / 0.2);
+    .hero-image {
+      width: 100%;
+      max-height: 240px;
+      object-fit: contain;
+      margin-bottom: 24px;
+      border-radius: 8px;
     }
     form {
-      background: white;
-      padding: 1.8rem 2rem;
-      border-radius: 12px;
-      box-shadow: 0 0 15px rgb(0 0 0 / 0.1);
       display: flex;
       flex-direction: column;
-      align-items: center;
-      gap: 1rem;
-      max-width: 420px;
-      margin: 0 auto;
+      gap: 14px;
     }
-    input[type=email] {
-      width: 100%;
-      padding: 0.75rem 1rem;
+    input[type="email"] {
+      padding: 14px 16px;
       font-size: 1rem;
-      border: 2px solid #4caf50;
       border-radius: 8px;
-      outline-offset: 2px;
+      border: 1.5px solid #00796b;
       transition: border-color 0.3s ease;
     }
-    input[type=email]:focus {
-      border-color: #388e3c;
+    input[type="email"]:focus {
+      outline: none;
+      border-color: #004d40;
+      background: #e0f7fa;
     }
     button {
-      background-color: #4caf50;
-      border: none;
+      background-color: #00796b;
       color: white;
-      cursor: pointer;
-      font-weight: 700;
-      padding: 0.75rem 1.8rem;
-      font-size: 1rem;
+      font-weight: 600;
+      padding: 14px 16px;
+      font-size: 1.1rem;
+      border: none;
       border-radius: 8px;
+      cursor: pointer;
       transition: background-color 0.3s ease;
-      width: 100%;
-      max-width: 300px;
     }
-    button:hover {
-      background-color: #388e3c;
+    button:hover:not(:disabled) {
+      background-color: #004d40;
     }
-    .footer {
-      text-align: center;
-      padding: 1rem 2rem;
-      font-size: 0.9rem;
-      color: #666;
-      border-top: 1px solid #ddd;
-      margin-top: auto;
+    button:disabled {
+      background-color: #80cbc4;
+      cursor: default;
     }
-    .moral-highlight {
-      color: #4caf50;
-      font-weight: 700;
+    .feedback {
+      font-size: 0.95rem;
+      min-height: 24px;
+      color: #d32f2f;
+      margin-top: -8px;
+      margin-bottom: 12px;
+    }
+    .success {
+      color: #388e3c;
+      margin-top: 12px;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 36px;
+      font-size: 0.85rem;
+      color: #607d8b;
     }
   </style>
 </head>
 <body>
-  <header>
+  <div class="container" role="main">
     <h1>HappyTales</h1>
-  </header>
+    <h2>Personalized Children's Books with Funny Animal Characters & Good Morals</h2>
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Child reading a book with animal characters illustration" class="hero-image" />
 
-  <main>
-    <h2>Personalized Kids' Books with Funny Animal Characters & Good Morals</h2>
-    <p class="lead">
-      Delight your children with engaging stories starring lovable animal characters, each teaching valuable life lessons wrapped in fun and laughter.
-    </p>
-    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Kids reading animal story book" />
-
-    <form id="waitlist-form">
-      <label for="email" style="display:none;">Email address</label>
-      <input type="email" id="email" name="email" placeholder="Enter your email to join the waitlist" required aria-label="Email address" />
-      <button type="submit">Join Our Waitlist</button>
+    <form id="waitlist-form" aria-label="Join HappyTales waitlist">
+      <input
+        type="email"
+        id="email"
+        aria-required="true"
+        aria-describedby="email-feedback"
+        placeholder="Enter your email to join the waitlist"
+        required
+      />
+      <div id="email-feedback" class="feedback" aria-live="polite"></div>
+      <button type="submit">Join Waitlist</button>
     </form>
-    <p id="message" role="alert" style="margin-top:1rem;color:#388e3c;font-weight:600;display:none;"></p>
-  </main>
 
-  <footer class="footer">
-    &copy; 2024 HappyTales. All rights reserved.
-  </footer>
+    <div id="success-message" class="success" role="alert" aria-live="polite" hidden>Thanks for joining! We'll keep you updated.</div>
+    
+    <footer>
+      &copy; 2024 HappyTales • Crafted for kids and parents who love stories
+    </footer>
+  </div>
 
-  <script>
+<script>
+  (function() {
     const form = document.getElementById('waitlist-form');
-    const message = document.getElementById('message');
-
-    form.addEventListener('submit', async (e) => {
+    const emailInput = document.getElementById('email');
+    const feedbackEl = document.getElementById('email-feedback');
+    const successMessage = document.getElementById('success-message');
+    
+    form.addEventListener('submit', function(e) {
       e.preventDefault();
-      const emailInput = form.email.value.trim();
-      if (!emailInput) return;
+      feedbackEl.textContent = '';
+      successMessage.hidden = true;
 
-      // Simulate API: Just store in localStorage as a mock
-      let waitlist = JSON.parse(localStorage.getItem('happytales_waitlist') || '[]');
-      if (waitlist.includes(emailInput)) {
-        message.style.color = '#d32f2f';
-        message.textContent = 'This email is already on the waitlist.';
-        message.style.display = 'block';
+      const email = emailInput.value.trim();
+      if (!validateEmail(email)) {
+        feedbackEl.textContent = 'Please enter a valid email address.';
         return;
       }
 
-      waitlist.push(emailInput);
-      localStorage.setItem('happytales_waitlist', JSON.stringify(waitlist));
-
-      message.style.color = '#388e3c';
-      message.textContent = 'Success! You’ve joined the waitlist.';
-      message.style.display = 'block';
-      form.reset();
+      // Simulate waitlist signup
+      setTimeout(() => {
+        // Save to localStorage mockup
+        let waitlist = JSON.parse(localStorage.getItem('happytales_waitlist') || '[]');
+        if (!waitlist.includes(email)) {
+          waitlist.push(email);
+          localStorage.setItem('happytales_waitlist', JSON.stringify(waitlist));
+        }
+        successMessage.hidden = false;
+        form.reset();
+      }, 600);
     });
-  </script>
+
+    function validateEmail(email) {
+      // Simple regex email validation
+      const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return re.test(email.toLowerCase());
+    }
+  })();
+</script>
 </body>
 </html>
